@@ -1,0 +1,106 @@
+
+AIRLINE ROUTE PLANNER
+---------------------
+1. Display All Airports
+2. Display Direct Flights from an Airport
+3. Find Shortest Route
+4. Check Whether a Route Exists
+5. Display Reachable Airports
+6. Display Network Statistics
+7. Exit
+Choose an option: 
+Network Statistics
+Total airports: 12
+Direct flight connections: 22
+Most connections: PHX (5)
+Average connections per airport: 3.67
+Longest direct flight: 1730.00 miles
+Shortest direct flight: 120.00 miles
+
+AIRLINE ROUTE PLANNER
+---------------------
+1. Display All Airports
+2. Display Direct Flights from an Airport
+3. Find Shortest Route
+4. Check Whether a Route Exists
+5. Display Reachable Airports
+6. Display Network Statistics
+7. Exit
+Choose an option: Starting airport: Destination: 
+Shortest route:
+SAN -> PHX -> DEN -> ORD
+Total distance: 1829.00 miles
+
+AIRLINE ROUTE PLANNER
+---------------------
+1. Display All Airports
+2. Display Direct Flights from an Airport
+3. Find Shortest Route
+4. Check Whether a Route Exists
+5. Display Reachable Airports
+6. Display Network Statistics
+7. Exit
+Choose an option: Starting airport: Destination: 
+Shortest route:
+SAN -> PHX -> DEN
+Total distance: 941.00 miles
+
+AIRLINE ROUTE PLANNER
+---------------------
+1. Display All Airports
+2. Display Direct Flights from an Airport
+3. Find Shortest Route
+4. Check Whether a Route Exists
+5. Display Reachable Airports
+6. Display Network Statistics
+7. Exit
+Choose an option: Starting airport: Destination: 
+Shortest route:
+SAN
+Total distance: 0.00 miles
+
+AIRLINE ROUTE PLANNER
+---------------------
+1. Display All Airports
+2. Display Direct Flights from an Airport
+3. Find Shortest Route
+4. Check Whether a Route Exists
+5. Display Reachable Airports
+6. Display Network Statistics
+7. Exit
+Choose an option: Starting airport: Destination: A route exists between SAN and JFK.
+
+AIRLINE ROUTE PLANNER
+---------------------
+1. Display All Airports
+2. Display Direct Flights from an Airport
+3. Find Shortest Route
+4. Check Whether a Route Exists
+5. Display Reachable Airports
+6. Display Network Statistics
+7. Exit
+Choose an option: Starting airport: 
+Airports reachable from SAN:
+SAN - San Diego
+LAX - Los Angeles
+SFO - San Francisco
+SEA - Seattle
+ORD - Chicago
+DEN - Denver
+LAS - Las Vegas
+PHX - Phoenix
+DFW - Dallas/Fort Worth
+ATL - Atlanta
+JFK - New York
+MIA - Miami
+
+AIRLINE ROUTE PLANNER
+---------------------
+1. Display All Airports
+2. Display Direct Flights from an Airport
+3. Find Shortest Route
+4. Check Whether a Route Exists
+5. Display Reachable Airports
+6. Display Network Statistics
+7. Exit
+Choose an option: Exiting Airline Route Planner.
